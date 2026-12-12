@@ -2,7 +2,7 @@ import os
 
 # Wi-Fi excuse entry: writes one excuse line to entry.txt.
 
-ENTRY = "I am from 2016, I have one blinking eye left, and you asked me to carry a 4K wedding."
+ENTRY = 'Your laptop said "just one more tab," then brought 47 friends, so I left the group chat.'
 
 assert 1 <= len(ENTRY) <= 200, len(ENTRY)
 
